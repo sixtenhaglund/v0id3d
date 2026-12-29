@@ -16,6 +16,10 @@ Purification swallows you.
   with black holes — and **THE SPACE ARACHNID**.
 - **ANCIENT RUINS**: stone ruins, temples and a pitch-dark cave. Every enemy wears stone
   armour, and the **GOLEMS** punch and throw boulders. At the end waits **THE ANCIENT SOUL**.
+- **VIRUS DETECTED**: an infection has got in before you — and it ends at **THE PLAGUE MASTER**.
+- **THE HEART OF PURITY**: the last layer. **THE UNIVERSE BREAKER** is watching.
+
+**Warning:** the game has flashing lights and screen shake.
 
 ## Controls
 
